@@ -27,10 +27,10 @@ Safety features:
 Planned:
 - Data structures (array, list, dictionary, stack, queue)
 - User-defined functions, recursion, libraries
-- Operators for functions (numerical derivatives, integrals, probably something else)
+- matrix data type (for 2*2 matrices)
 - Quality of life features
 - Bugfixes
-- Integration into the game
+- Integration into the game, data types for all the accessible components
 
 How to launch:
 - Download the latest version from releases
